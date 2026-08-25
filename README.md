@@ -1,2 +1,2 @@
 # Advanced-Attendance-Management-System
-Web-based attendance management system with role-based access, GPS geofencing, and face recognition — built with Angular, Django REST Framework, and MySQL
+Developed a web-based attendance system with role-based authentication, GPS geofencing, face recognition, real-time attendance tracking, and automated reporting using Angular, Django REST Framework, and MySQL.
